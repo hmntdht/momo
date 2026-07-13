@@ -9,11 +9,6 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
-  {
-  "scripts": {
-    "build": "[my-framework] build --output public"
-  },
-}
   "dependencies": {
     "@auth0/auth0-react": "^2.21.0",
     "@tailwindcss/vite": "^4.3.2",
